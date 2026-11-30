@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Portfolio of Aman Rai, B.Tech Artificial Intelligence student at SRGI.">
+  <title>Aman Rai | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a class="logo" href="#home">Aman Rai</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="themes" role="group" aria-label="Colour theme">
+      <button class="swatch" data-theme="royal" style="--a:#2f4fd8;--b:#ffc83d" aria-label="Royal colour theme" aria-pressed="false" title="Royal"></button>
+      <button class="swatch" data-theme="crimson" style="--a:#b3262e;--b:#ffd166" aria-label="Crimson colour theme" aria-pressed="false" title="Crimson"></button>
+      <button class="swatch" data-theme="slate" style="--a:#3d5a80;--b:#ee6c4d" aria-label="Slate colour theme" aria-pressed="false" title="Slate"></button>
+      <button class="swatch" data-theme="amber" style="--a:#b45309;--b:#2dd4bf" aria-label="Amber colour theme" aria-pressed="false" title="Amber"></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Hi, I’m Aman Rai.<br>Learning to build smart things, one project at a time.</h1>
+        <p>B.Tech student in Artificial Intelligence at SRGI, turning ideas into projects I can share on GitHub.</p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#projects">See my projects</a>
+          <a class="btn" href="https://github.com/ar5556028-code" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/aman-rai-034910271" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="photo">
+        <span class="initials" aria-hidden="true">AR</span>
+        <img src="photo.jpg" alt="Photo of Aman Rai" onerror="this.remove()">
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2>About me</h2>
+      <p class="lead">I’m a B.Tech student in the Artificial Intelligence branch at SRGI. I enjoy learning by building: I start with a small idea, make it work, and put it on GitHub so anyone can try it.</p>
+      <p class="lead">I’m growing my programming skills project by project and exploring how AI can be used to solve real problems.</p>
+    </section>
+
+    <section class="section alt" id="education">
+      <h2>Education</h2>
+      <div class="edu-card">
+        <h3>B.Tech in Artificial Intelligence</h3>
+        <p>SRGI</p>
+      </div>
+    </section>
+
+    <section class="section" id="toolkit">
+      <h2>My toolkit</h2>
+      <div class="toolkit">
+        <div class="tool-group">
+          <h3>Focus area</h3>
+          <ul class="chips"><li>Artificial Intelligence</li><li>Programming</li></ul>
+        </div>
+        <div class="tool-group">
+          <h3>Tools</h3>
+          <ul class="chips"><li>Git &amp; GitHub</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="projects">
+      <h2>Projects</h2>
+      <p class="muted intro">Open a project live in your browser, or read the code on GitHub.</p>
+      <div class="projects two">
+        <article class="project">
+          <div class="project-icon c1" aria-hidden="true">✊</div>
+          <h3>Rock Paper Scissors</h3>
+          <p>A Rock Paper Scissors game you play against the computer.</p>
+          <div class="links">
+            <a class="btn primary" href="https://ar5556028-code.github.io/Rock-Paper-Scissors/" target="_blank" rel="noopener">Live demo</a>
+            <a class="btn" href="https://github.com/ar5556028-code/Rock-Paper-Scissors" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-icon c2" aria-hidden="true">📂</div>
+          <h3>More on GitHub</h3>
+          <p>Browse every repository, including new projects as I build them.</p>
+          <div class="links">
+            <a class="btn primary" href="https://github.com/ar5556028-code?tab=repositories" target="_blank" rel="noopener">All repositories</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <h2>Let’s connect</h2>
+      <p class="lead">Want to talk about a project or an opportunity? Reach out on LinkedIn or take a look at my code on GitHub.</p>
+      <div class="hero-buttons center">
+        <a class="btn primary" href="https://www.linkedin.com/in/aman-rai-034910271" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/ar5556028-code" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aman Rai</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
